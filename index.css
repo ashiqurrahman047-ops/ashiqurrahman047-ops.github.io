@@ -1,0 +1,127 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth};
+body{
+    margin:0;
+    font-family:"Noto Sans JP",Arial,sans-serif;
+    color:#333;
+    background-color:#f5f7fa;
+    line-height:1.7;
+
+}
+/* Header styles */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background-color:NAVY;
+    position:sticky;/*আঠার মতো লেগে থাকো*/
+    top:0;/*উপর থেকে 0 পিক্সেল দূরত্বে থাকো/স্ক্রিনের একদম উপরে লেগে থাকো*/
+
+    
+}
+/*logo styles */
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+/* Navigation styles */
+.nav-links{
+    list-style:none;
+    display:flex;/*horizontal layout*/
+    margin:0;/*remove default margin*/
+    padding:0;/*remove default padding*/
+    gap:20px;
+
+}
+/* Navigation link styles */
+.nav-links a{
+    color:white;
+    text-decoration:none;/*remove underline*/
+    font-size:18px;
+   
+
+}
+.nav-links a:hover{
+    text-decoration:underline;/*underline on hover*/
+    color:lightblue;
+}
+/* Hero section styles */
+#hero{
+    text-align:center;
+    /* padding:100px 20px; */
+    background-color:#e0f7fa;
+    
+    min-height:60vh;/*viewport height/স্ক্রিনের ৬০% উঁচু/px সবসময় একই মাপ, 
+    কিন্তু vh স্ক্রিন অনুযায়ী বদলায়। বড় monitor এ বড়, ফোনে ছোট।*/
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+     max-width: none;   /* section এর 900px নিয়ম hero তে লাগবে না */
+    
+}
+#hero h1{
+    font-size:40px;
+    color: navy;
+    margin-bottom:20px;
+}
+/*section styles */
+section{
+    padding:60px 20px;
+    max-width:900px;/*content width*/
+    margin:0 auto;
+}
+section h2{
+    font-size:32px;
+    color:navy;
+    margin-bottom:20px;
+    padding-bottom:10px;
+    border-bottom:3px solid navy;
+    display:inline-block;
+}
+#skills ul{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    list-style:none;
+    padding:0;
+}
+#skills li{
+    background-color:white;
+    border:1px solid navy;
+    border-radius:20px;
+    padding:8px 18px;
+    color:navy;
+    font-weight:bold;
+    
+    
+}
+/*footer*/
+footer{
+    text-align:center;
+    padding:20px;
+    background-color:NAVY;
+    color:white;
+}
+/* ===== ফোনের জন্য ===== */
+@media (max-width:600px){
+    .header{
+        flex-direction:column;
+        gap:10px;
+        z-index:100;
+
+    }
+    .nav-links{
+      flex-wrap: wrap;
+        justify-content:center;
+    }
+    #hero h1{
+        font-size:28px;
+    }
+    section h2{
+        font-size:24px;
+    }
+}
